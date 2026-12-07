@@ -1,6 +1,6 @@
 Package: nBootstrap
 Title: Nonparametric Bootstrap Confidence Intervals
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: 
     person(given = "Ivan Jacob Agaloos",
            family = "Pesigan",
@@ -26,7 +26,7 @@ Suggests: knitr, rmarkdown, testthat
 VignetteBuilder: knitr
 Config/roxygen2/version: 8.1.2.9000
 NeedsCompilation: yes
-Packaged: 2026-12-06 07:33:17 UTC; root
+Packaged: 2026-12-07 06:44:44 UTC; root
 Author: Ivan Jacob Agaloos Pesigan [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0003-4818-8420>)
 Maintainer: Ivan Jacob Agaloos Pesigan <r.jeksterslab@gmail.com>
