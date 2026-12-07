@@ -7,6 +7,10 @@
 #' \frac{\hat{z}_{0} + z_{p}}{1 - \hat{a} \left( \hat{z}_{0} + z_{p}
 #' \right)} \right)},
 #' with the acceleration \eqn{\hat{a}} from the jackknife estimates.
+#' The limits are `NA` when this probability is undefined, for example,
+#' when every draw is on one side of the estimate
+#' (\eqn{\hat{z}_{0}} is infinite) or a jackknife estimate is missing.
+#' The other parameters are not affected.
 #'
 #' @author Ivan Jacob Agaloos Pesigan
 #'
