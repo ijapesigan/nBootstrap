@@ -4,7 +4,10 @@ Returns bias-corrected and accelerated confidence intervals from the
 draws of a nonparametric bootstrap: the quantiles of the draws at
 \\(\Phi \left( \hat{z}\_{0} + \frac{\hat{z}\_{0} + z\_{p}}{1 - \hat{a}
 \left( \hat{z}\_{0} + z\_{p} \right)} \right)\\), with the acceleration
-\\(\hat{a}\\) from the jackknife estimates.
+\\(\hat{a}\\) from the jackknife estimates. The limits are `NA` when
+this probability is undefined, for example, when every draw is on one
+side of the estimate (\\(\hat{z}\_{0}\\) is infinite) or a jackknife
+estimate is missing. The other parameters are not affected.
 
 ## Usage
 

@@ -1,5 +1,16 @@
 # Changelog
 
+## nBootstrap 0.1.1
+
+### Bug fixes
+
+- [`BCaCI()`](https://ijapesigan.github.io/nBootstrap/reference/BCaCI.md)
+  (`.BCACI()`) returns `NA` limits for a parameter whose adjusted
+  probability is undefined: every draw on one side of the estimate
+  (infinite `z0`), constant jackknife estimates, or a missing one.
+  Version 0.1.0 stopped with an error, and the intervals of the other
+  parameters were lost. Other results are unchanged.
+
 ## nBootstrap 0.1.0
 
 ### New features

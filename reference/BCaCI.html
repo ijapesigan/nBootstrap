@@ -5,13 +5,21 @@ the quantiles of the draws at
 \(\Phi \left( \hat{z}_{0} +
 \frac{\hat{z}_{0} + z_{p}}{1 - \hat{a} \left( \hat{z}_{0} + z_{p}
 \right)} \right)\),
-with the acceleration \(\hat{a}\) from the jackknife estimates."><meta property="og:description" content="Returns bias-corrected and accelerated confidence intervals
+with the acceleration \(\hat{a}\) from the jackknife estimates.
+The limits are NA when this probability is undefined, for example,
+when every draw is on one side of the estimate
+(\(\hat{z}_{0}\) is infinite) or a jackknife estimate is missing.
+The other parameters are not affected."><meta property="og:description" content="Returns bias-corrected and accelerated confidence intervals
 from the draws of a nonparametric bootstrap:
 the quantiles of the draws at
 \(\Phi \left( \hat{z}_{0} +
 \frac{\hat{z}_{0} + z_{p}}{1 - \hat{a} \left( \hat{z}_{0} + z_{p}
 \right)} \right)\),
-with the acceleration \(\hat{a}\) from the jackknife estimates."></head><body>
+with the acceleration \(\hat{a}\) from the jackknife estimates.
+The limits are NA when this probability is undefined, for example,
+when every draw is on one side of the estimate
+(\(\hat{z}_{0}\) is infinite) or a jackknife estimate is missing.
+The other parameters are not affected."></head><body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
 
 
@@ -19,7 +27,7 @@ with the acceleration \(\hat{a}\) from the jackknife estimates."></head><body>
 
     <a class="navbar-brand me-2" href="../index.html">nBootstrap</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.1</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -54,7 +62,11 @@ the quantiles of the draws at
 \(\Phi \left( \hat{z}_{0} +
 \frac{\hat{z}_{0} + z_{p}}{1 - \hat{a} \left( \hat{z}_{0} + z_{p}
 \right)} \right)\),
-with the acceleration \(\hat{a}\) from the jackknife estimates.</p>
+with the acceleration \(\hat{a}\) from the jackknife estimates.
+The limits are <code>NA</code> when this probability is undefined, for example,
+when every draw is on one side of the estimate
+(\(\hat{z}_{0}\) is infinite) or a jackknife estimate is missing.
+The other parameters are not affected.</p>
     </div>
 
     <div class="section level2">
