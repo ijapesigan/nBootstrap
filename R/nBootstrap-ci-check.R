@@ -27,10 +27,12 @@
 #' @family Confidence Intervals Functions
 #' @keywords nBootstrap ci internal
 #' @noRd
-.CheckCI <- function(thetahatstar,
-                     thetahat,
-                     alpha,
-                     jackknife) {
+.CheckCI <- function(
+  thetahatstar,
+  thetahat,
+  alpha,
+  jackknife
+) {
   stopifnot(
     is.numeric(x = thetahatstar),
     is.matrix(x = thetahatstar),
