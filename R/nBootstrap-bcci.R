@@ -49,9 +49,11 @@
 #' @family Confidence Intervals Functions
 #' @keywords nBootstrap ci
 #' @export
-BCCI <- function(thetahatstar,
-                 thetahat,
-                 alpha = c(0.05, 0.01, 0.001)) {
+BCCI <- function(
+  thetahatstar,
+  thetahat,
+  alpha = c(0.05, 0.01, 0.001)
+) {
   thetahatstar <- as.matrix(x = thetahatstar)
   .CheckCI(
     thetahatstar = thetahatstar,
